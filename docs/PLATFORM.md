@@ -1,5 +1,7 @@
 # React Native / Expo setup
 
+Start with [clone-to-run setup](SETUP.md) for installation, app registration and .env values.
+
 A system-browser flow with device PKCE and Expo SecureStore, plus the npm SDK backend.
 
 ```sh
