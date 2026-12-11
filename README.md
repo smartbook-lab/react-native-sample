@@ -15,7 +15,7 @@ npm install
 
 Requires Node.js 22+ (24 recommended), npm, a Smartbook developer account with separate console 2FA, and two sandbox apps: one for auth and one for SmarteePay. Xcode with iOS Simulator on macOS for iOS, or Android Studio/SDK with an emulator or USB device for Android. Use an installed Expo development build, not Expo Go.
 
-The SDK source repositories are [sdk-auth](https://github.com/mjaytech/sdk-auth/tree/develop) and [sdk-smarteepay](https://github.com/mjaytech/sdk-smarteepay/tree/develop). Both SDKs are published as version 0.1.0; npm install fetches them directly. The setup guide also documents optional local source testing. No internal Smartbook server checkout is needed.
+The SDK source repositories are [sdk-auth](https://github.com/mjaytech/sdk-auth/tree/develop) and [sdk-smarteepay](https://github.com/mjaytech/sdk-smarteepay/tree/develop). Both SDKs are published as version 0.1.1; npm install fetches them directly. The setup guide also documents optional local source testing. No internal Smartbook server checkout is needed.
 
 ## Run after configuration
 
